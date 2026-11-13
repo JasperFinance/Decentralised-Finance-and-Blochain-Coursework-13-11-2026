@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/claude/sp500_forecast
+plugins: platformdirs-4.13.3, anyio-4.15.1
+collecting ... collected 9 items
+
+tests/test_pipeline.py::test_accuracy_matches_brief_and_starter_pack PASSED [ 11%]
+tests/test_pipeline.py::test_official_and_fred_closes_agree PASSED       [ 22%]
+tests/test_pipeline.py::test_friday_noon_sees_thursday_close_not_friday PASSED [ 33%]
+tests/test_pipeline.py::test_friday_noon_does_not_see_thursday_yield PASSED [ 44%]
+tests/test_pipeline.py::test_momentum_uses_lookback_plus_one_closes PASSED [ 55%]
+tests/test_pipeline.py::test_no_training_target_after_origin PASSED      [ 66%]
+tests/test_pipeline.py::test_shrinkage_keeps_mean_forecast_at_mean_return PASSED [ 77%]
+tests/test_pipeline.py::test_ols_matches_numpy_polyfit_for_one_factor PASSED [ 88%]
+tests/test_pipeline.py::test_test_run_forecast_is_reproducible PASSED    [100%]
+
+============================== 9 passed in 0.83s ===============================

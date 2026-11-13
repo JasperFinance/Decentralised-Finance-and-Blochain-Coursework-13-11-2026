@@ -1,0 +1,40 @@
+                                   period     model   n  mean_abs_pct_err  mean_marks  worst_marks  beats_unchanged_share  t_stat_vs_unchanged
+          full (2018-12-07 to 2026-10-09) unchanged 410            1.9293     40.4503         0.00                    NaN                  NaN
+          full (2018-12-07 to 2026-10-09)     drift 410            1.8804     40.7071         0.00                 0.5976              -3.1385
+          full (2018-12-07 to 2026-10-09)       mom 410            1.8893     40.6705         0.00                 0.5976              -2.4766
+          full (2018-12-07 to 2026-10-09)     rates 410            1.8722     40.7543         0.00                 0.5805              -3.2484
+          full (2018-12-07 to 2026-10-09) mom_rates 410            1.8815     40.7154         0.00                 0.5732              -2.6396
+   pre_holdout (2018-12-07 to 2025-10-10) unchanged 358            1.9797     40.2120         0.00                    NaN                  NaN
+   pre_holdout (2018-12-07 to 2025-10-10)     drift 358            1.9300     40.4754         0.00                 0.5978              -2.9968
+   pre_holdout (2018-12-07 to 2025-10-10)       mom 358            1.9402     40.4329         0.00                 0.5978              -2.2839
+   pre_holdout (2018-12-07 to 2025-10-10)     rates 358            1.9191     40.5362         0.00                 0.5782              -3.1565
+   pre_holdout (2018-12-07 to 2025-10-10) mom_rates 358            1.9299     40.4910         0.00                 0.5726              -2.5133
+holdout_last52 (2025-10-17 to 2026-10-09) unchanged  52            1.5818     42.0912        27.35                    NaN                  NaN
+holdout_last52 (2025-10-17 to 2026-10-09)     drift  52            1.5393     42.3027        28.95                 0.5962              -0.9444
+holdout_last52 (2025-10-17 to 2026-10-09)       mom  52            1.5388     42.3058        29.07                 0.5962              -0.9539
+holdout_last52 (2025-10-17 to 2026-10-09)     rates  52            1.5490     42.2556        29.20                 0.5962              -0.7853
+holdout_last52 (2025-10-17 to 2026-10-09) mom_rates  52            1.5480     42.2606        29.41                 0.5769              -0.8003
+
+Sensitivity (primary model mean marks):
+    parameter     value  is_base_setting   n  primary_mean_abs_pct_err  primary_mean_marks  drift_mean_marks  unchanged_mean_marks
+       shrink       0.0            False 410                     1.880              40.707            40.707                40.450
+       shrink      0.25            False 410                     1.880              40.718            40.707                40.450
+       shrink       0.5             True 410                     1.881              40.715            40.707                40.450
+       shrink      0.75            False 410                     1.886              40.702            40.707                40.450
+       shrink       1.0            False 410                     1.891              40.681            40.707                40.450
+ mom_lookback         5            False 413                     1.893              40.652            40.631                40.378
+ mom_lookback        10            False 412                     1.890              40.679            40.656                40.400
+ mom_lookback        20             True 410                     1.881              40.715            40.707                40.450
+ mom_lookback        60            False 401                     1.845              40.897            40.832                40.584
+rate_lookback        20            False 410                     1.898              40.633            40.707                40.450
+rate_lookback        40            False 410                     1.891              40.669            40.707                40.450
+rate_lookback        60             True 410                     1.881              40.715            40.707                40.450
+rate_lookback       120            False 410                     1.883              40.708            40.707                40.450
+       window expanding             True 410                     1.881              40.715            40.707                40.450
+       window       156            False 410                     1.887              40.691            40.669                40.450
+       window       260            False 410                     1.884              40.708            40.703                40.450
+
+Forecast-error quantiles (return): {0.05: -0.0397, 0.1: -0.0288, 0.5: 0.0038, 0.9: 0.0282, 0.95: 0.0387}
+Adverse: {'historical_5th_pct_weekly_return': -0.0363, 'historical_1st_pct_weekly_return': -0.0841, 'worst_weekly_return_in_sample': -0.1242, 'marks_if_5th_pct_week_vs_primary_forecast': 30.28, 'marks_if_1st_pct_week_vs_primary_forecast': 3.17}
+
+Saved to test_run/backtest_as_of_cutoff/

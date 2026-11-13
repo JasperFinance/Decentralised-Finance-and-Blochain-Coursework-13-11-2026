@@ -1,0 +1,70 @@
+{
+  "market": "S&P 500 price index",
+  "unit": "index points",
+  "reference_source": "Official closing price-index level, S&P Dow Jones Indices",
+  "information_cutoff_london": "2026-11-13T12:00:00+00:00",
+  "target": "Official close on 2026-11-20 (16:00 New York)",
+  "model": "mom_rates",
+  "config": {
+    "mom_lookback": 20,
+    "rate_lookback": 60,
+    "window": null,
+    "min_train": 104,
+    "shrink": 0.5
+  },
+  "factors": {
+    "baseline_date": "2026-11-12",
+    "baseline": 7592.4,
+    "mom_start_date": "2026-10-15",
+    "mom_start_level": 7744.06,
+    "mom": -0.0195840424790098,
+    "dgs2_date": "2026-11-10",
+    "dgs2": 4.73,
+    "dgs2_start_date": "2026-08-14",
+    "dgs2_start": 4.17,
+    "dy2": 0.5600000000000005
+  },
+  "coefficients": {
+    "const": 0.003583919112999513,
+    "mom": -0.009797321688483698,
+    "dy2": -0.0031072466165830578
+  },
+  "n_train": 518,
+  "expected_return": 0.002035732171840788,
+  "forecast": 7607.856092941483,
+  "forecast_2dp": "7607.86",
+  "benchmark_unchanged": 7592.4,
+  "calculation": "r_hat = +0.003584 + -0.009797*mom + -0.003107*dy2; with mom=-0.019584, dy2=+0.5600 -> r_hat=+0.002036; F = 7592.40 x (1 +0.002036) = 7607.86",
+  "data_last_rows": {
+    "spx_last_eligible": "2026-11-12",
+    "spx_last_in_file": "2026-11-12",
+    "dgs2_last_eligible": "2026-11-10",
+    "dgs2_last_in_file": "2026-11-10"
+  },
+  "input_sha256": {
+    "FRED_DGS2.csv": "ce345ecc277ffff1c20a393c78e2572e4542c3c2c8399042fbca496d2758531e",
+    "FRED_SP500.csv": "79e79544bff5ee5f1d8096db7f79f184eb9e3a8738ddaa8810e44771ebbae800",
+    "SPDJI_SP500_PerformanceGraphExport.xls": "45dce4a5d483dfc8f50b6cb43876fa26d2cf719b248819b2449048f80d83f2e0",
+    "SPDJI_SP500_PerformanceGraphExport_2026-11-13.xls": "5f836f1aabfa29ec1986b0f0b62a58acb3a24ed470f58e20cf640470f7677d7c"
+  },
+  "software": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v445-x86_64-with-glibc2.39"
+  },
+  "generated_utc": "2026-11-13T10:47:17+00:00",
+  "checks": {
+    "data_fresh": true,
+    "truncation_identical": true,
+    "hand_recalculation_matches": true,
+    "hand_recalculated_forecast": 7607.856092941483
+  },
+  "same_cutoff_other_models": {
+    "unchanged": 7592.4,
+    "drift": 7616.682836551281,
+    "mom": 7618.156479359257,
+    "rates": 7605.879716906678,
+    "mom_rates": 7607.856092941483
+  }
+}

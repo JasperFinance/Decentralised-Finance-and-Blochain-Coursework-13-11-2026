@@ -1,0 +1,26 @@
+{
+  "forecast_error_quantiles_return": {
+    "0.05": -0.039694910958407194,
+    "0.1": -0.02882637704609393,
+    "0.5": 0.0037712616817336952,
+    "0.9": 0.028150300681377787,
+    "0.95": 0.038743628283109545
+  },
+  "adverse": {
+    "historical_5th_pct_weekly_return": -0.036277939547308215,
+    "historical_1st_pct_weekly_return": -0.08405716748458755,
+    "worst_weekly_return_in_sample": -0.12421625563628935,
+    "marks_if_5th_pct_week_vs_primary_forecast": 30.28,
+    "marks_if_1st_pct_week_vs_primary_forecast": 3.17
+  },
+  "config": {
+    "mom_lookback": 20,
+    "rate_lookback": 60,
+    "window": null,
+    "min_train": 104,
+    "shrink": 0.5
+  },
+  "n_scored_origins": 410,
+  "first_origin": "2018-12-07",
+  "last_origin": "2026-10-09"
+}

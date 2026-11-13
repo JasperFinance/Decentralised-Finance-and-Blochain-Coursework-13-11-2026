@@ -1,0 +1,11 @@
+Market        : S&P 500 price index (index points)
+Cutoff        : 2026-11-13T12:00:00+00:00
+Target        : Official close on 2026-11-20 (16:00 New York)
+Baseline      : 7592.40 (close 2026-11-12)
+Momentum      : -1.9584% (2026-10-15 -> 2026-11-12)
+2y yield chg  : +0.560 pp (2026-08-14 -> 2026-11-10)
+Coefficients  : {'const': 0.003583919112999513, 'mom': -0.009797321688483698, 'dy2': -0.0031072466165830578}  (n_train=518, shrink=0.5)
+Calculation   : r_hat = +0.003584 + -0.009797*mom + -0.003107*dy2; with mom=-0.019584, dy2=+0.5600 -> r_hat=+0.002036; F = 7592.40 x (1 +0.002036) = 7607.86
+POINT FORECAST: 7607.86
+Checks        : fresh=True, truncation=True, hand_recalc=True
+Saved         : outputs/final/forecast_record.json
